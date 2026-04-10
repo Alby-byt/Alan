@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Modern Typography: Inter for body, Outfit for headings -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Dynamic background blobs -->
+    <div class="blob-bg"></div>
+
+    <header id="header">
+        <nav>
+            <div class="logo">Portfo<span>lio.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="subtitle">Hello, I'm Alan S</h2>
+                <h1 class="title">B.tech Engineering<br><span class="gradient-text">Student</span></h1>
+                <p class="description">I am studying in Govt. Engineering college Idukki</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder glass">
+                    <div class="code-snippet">
+                        <pre><code>Hai Friends </code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            <div class="about-content glass">
+                <p>I'm a passionate web developer with a keen eye for aesthetics and a strong foundation in modern web
+                    technologies. I specialize in building responsive, accessible, and highly interactive user
+                    interfaces.</p>
+                <div class="skills">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Node.js</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <div class="project-grid">
+                <div class="project-card glass">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3>Interactive Dashboard</h3>
+                        <p>A stunning interactive dashboard built with modern web tools and robust charting libraries.
+                        </p>
+                        <a href="#" class="btn-link">View Project &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>An e-commerce platform with dynamic, seamless checkout flows and vivid animations.</p>
+                        <a href="#" class="btn-link">View Project &rarr;</a>
+                    </div>
+                </div>
+                <div class="project-card glass">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3>Landing Page</h3>
+                        <p>A stunning landing page focusing on micro-interactions and glassmorphism.</p>
+                        <a href="#" class="btn-link">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+            <div class="contact-container glass">
+                <form id="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; My Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
